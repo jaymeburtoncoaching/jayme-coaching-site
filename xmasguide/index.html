@@ -1,0 +1,943 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Busy Mum Christmas Guide · Jayme Burton Coaching</title>
+<meta name="description" content="A free Christmas planner for busy mums: a 25-day countdown, a no-equipment workout, gift and food planners, a glazed ham recipe with macros, and 2026 Australia Post dates.">
+<meta name="theme-color" content="#1F5641">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Busy Mum Christmas Guide">
+<meta property="og:description" content="Get Christmas sorted and keep moving through the silly season. Free from Jayme Burton Coaching.">
+<meta property="og:url" content="https://www.jaymeburton.com/xmasguide">
+<meta property="og:image" content="https://www.jaymeburton.com/xmasguide/assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --green:#1F5641;--green-d:#163F30;--green-l:#2E7A4F;--green-tint:#EAF2EC;
+  --red:#B3261E;--red-d:#8E1B1B;--red-tint:#FBE9E7;
+  --gold:#D4A62A;--gold-l:#EBC860;--gold-tint:#FBF3DC;--gold-line:#E3C878;
+  --cream:#FBF7EE;--paper:#FFFFFF;--ink:#1B2420;--muted:#4A5550;--line:#D9E1DB;
+  --radius:16px;--display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+body.locked{overflow:hidden}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--green)}
+button,input,select,textarea{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.candy{height:12px;background:repeating-linear-gradient(135deg,var(--red) 0 12px,#fff 12px 16px,var(--green) 16px 28px,#fff 28px 32px,var(--gold) 32px 44px,#fff 44px 48px)}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;border:0;font-weight:700;font-size:16px;cursor:pointer;text-decoration:none;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.98)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:var(--red-d)}
+.btn-gold{background:var(--gold-l);color:var(--ink)}.btn-gold:hover{background:var(--gold)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.btn-line{background:#fff;color:var(--green);border:1.5px solid var(--line)}.btn-line:hover{border-color:var(--green)}
+.btn-sm{min-height:40px;padding:8px 16px;font-size:14px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* ===== Gift-wrap gate ===== */
+.gate{position:fixed;inset:0;z-index:100;overflow-y:auto;overscroll-behavior:contain}
+.paper{position:fixed;inset:0;background-color:var(--red);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cpath d='M24 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23EBC860'/%3E%3Cpath d='M72 62l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z' fill='%23EBC860'/%3E%3Ccircle cx='74' cy='22' r='2.4' fill='%23F6EFE0'/%3E%3Ccircle cx='20' cy='72' r='2.4' fill='%23F6EFE0'/%3E%3Cellipse cx='43' cy='45' rx='7' ry='3.4' transform='rotate(-20 43 45)' fill='%231F5641'/%3E%3Cellipse cx='55' cy='45' rx='7' ry='3.4' transform='rotate(20 55 45)' fill='%232E7A4F'/%3E%3Ccircle cx='47' cy='49' r='2.3' fill='%238E1B1B'/%3E%3Ccircle cx='51.5' cy='49' r='2.3' fill='%238E1B1B'/%3E%3C/svg%3E");background-size:96px 96px;transition:transform 1s cubic-bezier(.6,.05,.3,1),opacity 1s ease}
+.paper::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,rgba(255,255,255,.12),rgba(0,0,0,.18) 80%)}
+.paper-l{clip-path:polygon(0 0,50% 0,47% 8%,52% 16%,48% 25%,53% 33%,47% 42%,51% 50%,46% 58%,52% 67%,48% 75%,53% 83%,47% 92%,50% 100%,0 100%)}
+.paper-r{clip-path:polygon(50% 0,100% 0,100% 100%,50% 100%,47% 92%,53% 83%,48% 75%,52% 67%,46% 58%,51% 50%,47% 42%,53% 33%,48% 25%,52% 16%,47% 8%)}
+.ribbon{position:fixed;background:linear-gradient(90deg,#B98C17,var(--gold-l) 30%,#F4DA8A 50%,var(--gold-l) 70%,#B98C17);box-shadow:0 2px 10px rgba(0,0,0,.25);transition:transform .6s ease,opacity .6s ease}
+.ribbon-v{top:0;bottom:0;left:50%;width:54px;margin-left:-27px}
+.ribbon-h{left:0;right:0;top:13vh;height:54px;margin-top:-27px;background:linear-gradient(180deg,#B98C17,var(--gold-l) 30%,#F4DA8A 50%,var(--gold-l) 70%,#B98C17)}
+.bow{position:fixed;left:50%;top:13vh;width:170px;height:120px;margin:-62px 0 0 -85px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.3));transition:transform .5s ease,opacity .5s ease}
+.gate-inner{position:relative;min-height:100%;display:flex;justify-content:center;align-items:flex-start;padding:calc(13vh + 80px) 16px 32px}
+.tag{position:relative;width:min(100%,420px);background:#FFFDF6;border-radius:18px 18px 22px 22px;padding:30px 24px 22px;box-shadow:0 18px 50px rgba(0,0,0,.35);transform:rotate(-1.5deg);transition:transform .5s ease,opacity .5s ease}
+.tag::before{content:"";position:absolute;left:50%;top:12px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--red);box-shadow:inset 0 0 0 4px #FFFDF6,0 0 0 2px var(--gold)}
+.tag-to,.tag-from{font-family:var(--display);font-weight:700;color:var(--red);font-size:15px}
+.tag-to{margin-top:10px}
+.tag h1{font-size:30px;color:var(--green);margin:6px 0 8px}
+.tag .lead{color:var(--muted);margin-bottom:16px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;font-weight:600;font-size:14px}
+.field input{min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:16px}
+.field input:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(31,86,65,.18)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.tag .btn{width:100%;margin-top:4px;font-size:17px}
+.fine{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.45}
+.err{color:var(--red-d);font-weight:600;font-size:14px;margin-top:8px;min-height:1px}
+.tag-from{text-align:right;margin-top:12px}
+.gate.opening .bow{transform:scale(.2) rotate(60deg);opacity:0}
+.gate.opening .ribbon-h{transform:translateX(110%)}
+.gate.opening .ribbon-v{transform:translateY(-110%)}
+.gate.opening .tag{transform:translateY(60px) rotate(6deg);opacity:0}
+.gate.opening .paper-l{transform:translate(-105%,3%) rotate(-7deg);transition-delay:.35s}
+.gate.opening .paper-r{transform:translate(105%,-3%) rotate(7deg);transition-delay:.35s}
+.gate.opening{pointer-events:none}
+@media (prefers-reduced-motion:reduce){.gate.opening .paper-l,.gate.opening .paper-r{transform:none;opacity:0;transition-delay:0s}}
+.confetti{position:fixed;top:-20px;width:10px;height:14px;z-index:110;pointer-events:none;border-radius:2px;animation:fall linear forwards}
+@keyframes fall{to{transform:translate3d(var(--dx),110vh,0) rotate(var(--rot));opacity:.9}}
+
+/* ===== Hero ===== */
+.hero{background:var(--green);color:#fff;position:relative;overflow:hidden}
+.hero .garland{position:absolute;top:12px;right:-20px;width:min(56vw,430px);height:auto;pointer-events:none;opacity:.95}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center;padding:48px 0 56px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.brand img{width:56px;height:56px;border-radius:12px;background:#fff;object-fit:contain;padding:4px}
+.brand span{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--gold-l)}
+.hello{font-family:var(--display);font-weight:700;color:var(--gold-l);font-size:20px;margin-bottom:10px}
+.hero h1{font-size:clamp(40px,7vw,72px);font-weight:800;letter-spacing:-.02em}
+.hero .sub{font-size:19px;color:#E6EFE9;margin:16px 0 22px;max-width:520px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.pill{background:rgba(255,255,255,.14);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px}
+.pill-red{background:var(--red)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.photo{position:relative;justify-self:center;width:min(100%,360px);background:#fff;padding:12px 12px 46px;border-radius:6px;transform:rotate(2.5deg);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.photo img{aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;width:100%;height:auto;border-radius:2px}
+.photo figcaption{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--display);font-weight:700;color:var(--green);font-size:17px}
+.photo::before{content:"";position:absolute;top:-14px;left:50%;width:110px;height:30px;margin-left:-55px;background:rgba(235,200,96,.85);transform:rotate(-3deg);box-shadow:0 2px 4px rgba(0,0,0,.15)}
+.sleeps{position:absolute;right:-18px;top:-22px;width:96px;height:96px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(8deg);box-shadow:0 6px 16px rgba(0,0,0,.3);border:3px solid var(--gold-l)}
+.sleeps b{font-family:var(--display);font-size:32px;line-height:1}
+.sleeps small{font-size:11px;font-weight:800;letter-spacing:.06em;margin-top:2px}
+@media (max-width:760px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);padding:32px 0 40px;gap:30px}
+  .photo{width:min(78%,300px)}
+  .hero .garland{width:64vw;right:-30px;opacity:.6}
+}
+
+/* ===== Sticky nav ===== */
+.toc{position:sticky;top:0;z-index:20;background:rgba(251,247,238,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.toc ol{list-style:none;margin:0;padding:10px 16px;display:flex;gap:8px;overflow-x:auto;max-width:980px;margin:0 auto;scrollbar-width:none}
+.toc ol::-webkit-scrollbar{display:none}
+.toc a{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;color:var(--green);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;background:#fff;border:1.5px solid var(--line);min-height:40px}
+.toc a span{color:var(--red);font-family:var(--display)}
+
+/* ===== Sections ===== */
+.sec{padding:48px 0 8px;scroll-margin-top:64px}
+.sec-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.num{flex:none;width:52px;height:52px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:800;font-size:20px;box-shadow:0 0 0 4px var(--gold-tint)}
+.sec-head h2{font-size:clamp(28px,4.4vw,40px);color:var(--green)}
+.sec-head p{color:var(--muted);margin-top:6px;max-width:620px}
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:var(--radius);padding:18px}
+.card-gold{background:var(--gold-tint);border-color:var(--gold-line)}
+.card-green{background:var(--green-tint);border-color:#CFE0D5}
+.card h3{font-size:20px;color:var(--green);margin-bottom:10px}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
+.stack{display:flex;flex-direction:column;gap:16px}
+.divider{height:2px;background:var(--gold-line);border:0;margin:40px 0 0}
+
+/* Checkboxes */
+.chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer;padding:6px 0;min-height:36px}
+.chk input,.tick{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;margin:1px 0 0;border:2px solid var(--ink);border-radius:6px;background:#fff;cursor:pointer;display:grid;place-content:center;transition:background .15s}
+.chk input::after,.tick::after{content:"";width:11px;height:6px;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+.chk input:checked,.tick:checked{background:var(--green);border-color:var(--green)}
+.chk input:checked::after,.tick:checked::after{opacity:1}
+.chk input:checked+span{text-decoration:line-through;text-decoration-color:rgba(27,36,32,.45);color:var(--muted)}
+.progress{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--green);font-size:14px;margin-bottom:16px;flex-wrap:wrap}
+.bar{flex:1;min-width:140px;height:10px;border-radius:99px;background:#E3E9E5;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--green),var(--gold));transition:width .3s}
+
+/* ===== 01 Countdown ===== */
+.days{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.day{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:150px;transition:border-color .2s,box-shadow .2s}
+.day-top{display:flex;justify-content:space-between;align-items:baseline}
+.day-top b{font-family:var(--display);font-size:28px;line-height:1;color:var(--red)}
+.day:nth-child(even) .day-top b{color:var(--green)}
+.day-top small{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.day .chk{font-size:14px;line-height:1.35;flex:1;padding:0}
+.day .chk input{width:20px;height:20px}
+.move{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--green);cursor:pointer;min-height:32px}
+.move input{appearance:none;-webkit-appearance:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--green);margin:0;cursor:pointer;background:#fff;transition:background .15s}
+.move input:checked{background:radial-gradient(circle,var(--gold-l) 0 45%,var(--green) 48%)}
+.day.post{background:var(--gold-tint);border-color:var(--gold-line)}
+.day.eve{background:var(--green);border-color:var(--green);color:#fff}
+.day.xmas{background:var(--red);border-color:var(--red);color:#fff}
+.day.eve .day-top b,.day.xmas .day-top b{color:var(--gold-l)}
+.day.eve .day-top small,.day.xmas .day-top small{color:#F3E9D2}
+.day.eve .move,.day.xmas .move{color:#fff}
+.day.eve .move input,.day.xmas .move input{border-color:#fff;background:transparent}
+.day.eve .chk input,.day.xmas .chk input{border-color:#fff;background:transparent}
+.day.eve .chk input:checked+span,.day.xmas .chk input:checked+span{color:#F3E9D2}
+.day.today{box-shadow:0 0 0 3px var(--gold),0 8px 20px rgba(0,0,0,.08)}
+.day.today::before{content:"Today";position:absolute;top:-11px;left:12px;background:var(--gold-l);color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:99px}
+.day.past:not(.done){opacity:.78}
+
+/* ===== 02 Workout ===== */
+.times{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.time{border:2px solid transparent;border-radius:14px;padding:14px;text-align:left;cursor:pointer;color:#fff;min-height:84px}
+.time b{display:block;font-family:var(--display);font-size:26px;line-height:1.1}
+.time span{font-size:13.5px;opacity:.92}
+.time[data-min="10"]{background:var(--green)}
+.time[data-min="20"]{background:var(--red)}
+.time[data-min="30"]{background:var(--gold);color:var(--ink)}
+.time[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 3px var(--gold-l)}
+@media (max-width:520px){.times{grid-template-columns:minmax(0,1fr)}.time{min-height:0}}
+.list-rows{display:flex;flex-direction:column;gap:6px;font-size:15px}
+.list-rows div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #CBD7CF;padding-bottom:6px}
+.list-rows b{white-space:nowrap}
+.moves{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.moves{grid-template-columns:minmax(0,1fr)}}
+.mv{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:14px}
+.mv-h{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.mv-h i{font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-content:center;font-weight:800;font-family:var(--display)}
+.mv-h b{font-family:var(--display);font-size:19px;color:var(--green)}
+.mv p{font-size:14.5px}
+.mv .alt{margin-top:8px;font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+.mv .alt strong.e{color:var(--green)}.mv .alt strong.h{color:var(--red)}
+.timer{background:var(--green-d);color:#fff;border-radius:20px;padding:22px;text-align:center;position:relative;overflow:hidden}
+.timer .phase{font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:var(--gold-l)}
+.timer .mvname{font-family:var(--display);font-size:clamp(26px,5vw,36px);font-weight:800;margin-top:6px}
+.timer .clock{font-family:var(--display);font-size:clamp(64px,14vw,104px);font-weight:800;line-height:1;margin:8px 0;font-variant-numeric:tabular-nums}
+.timer .meta{font-size:14px;color:#D7E5DB}
+.timer.rest{background:#2B3A33}
+.timer.work{background:var(--red)}
+.timer-ctrls{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:16px}
+.timer .ring{position:absolute;left:0;bottom:0;height:6px;background:var(--gold-l);width:0;transition:width .25s linear}
+.baubles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:12px}
+@media (max-width:520px){.baubles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.bauble{background:none;border:0;padding:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.bauble svg{width:56px;height:64px}
+.bauble .b-body{fill:#fff;stroke:var(--red);stroke-width:3;transition:fill .25s}
+.bauble[aria-pressed="true"] .b-body{stroke:transparent}
+.bauble[aria-pressed="true"] .b-shine{opacity:.55}
+.bauble .b-shine{opacity:0}
+.bauble small{font-weight:700;font-size:13px;color:var(--muted)}
+
+/* ===== Editable rows ===== */
+.rows{display:flex;flex-direction:column;gap:10px}
+.row{display:grid;gap:8px;align-items:end;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px}
+.row label{display:flex;flex-direction:column;gap:3px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em;min-width:0}
+.row input[type=text],.row input[type=number],.row input[type=date],.row input[type=tel]{width:100%;min-height:40px;padding:6px 10px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:15px;color:var(--ink)}
+.row input:focus{border-color:var(--green);outline:none}
+.row .cb{flex-direction:row;align-items:center;gap:6px;min-height:40px;font-size:13px;color:var(--ink)}
+.del{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--muted);font-size:20px;line-height:1;align-self:end}
+.del:hover{border-color:var(--red);color:var(--red)}
+.add-row{margin-top:10px}
+.gift-row{grid-template-columns:1.1fr 1.6fr .8fr .8fr auto auto 40px}
+.two-row{grid-template-columns:1.6fr 1fr 40px}
+.parcel-row{grid-template-columns:1.6fr 1fr 1fr 1fr 1.2fr auto 40px}
+.card-row{grid-template-columns:1.8fr auto auto auto 40px}
+@media (max-width:760px){
+  .gift-row{grid-template-columns:1fr 1fr}.gift-row label:nth-child(2){grid-column:span 2}.gift-row .del{grid-column:2;justify-self:end}
+  .parcel-row{grid-template-columns:1fr 1fr}.parcel-row label:first-child{grid-column:span 2}.parcel-row .del{grid-column:2;justify-self:end}
+  .card-row{grid-template-columns:1fr 1fr 1fr}.card-row label:first-child{grid-column:span 3}.card-row .del{grid-column:3;justify-self:end}
+}
+.totals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.tot{background:var(--green);color:#fff;border-radius:14px;padding:12px 14px}
+.tot small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#D7E5DB}
+.tot b{font-family:var(--display);font-size:26px}
+.tot.warn{background:var(--red)}
+@media (max-width:520px){.totals{grid-template-columns:minmax(0,1fr)}}
+.budget-in{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;font-weight:700;color:var(--green)}
+.budget-in input{width:160px;min-height:44px;padding:6px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:18px;font-weight:700}
+
+/* Simple item lists */
+.items{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.items li{display:flex;align-items:center;gap:8px;border-bottom:1px dashed #CBD7CF}
+.items li .chk{flex:1;min-width:0}
+.items li .chk span{overflow-wrap:anywhere}
+.items .x{border:0;background:none;color:var(--muted);font-size:20px;cursor:pointer;width:36px;height:36px;border-radius:8px}
+.items .x:hover{color:var(--red);background:var(--red-tint)}
+.adder{display:flex;gap:8px;margin-top:8px}
+.adder input{flex:1;min-width:0;min-height:42px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:#fff;font-size:15px}
+.adder button{min-height:42px;padding:0 16px;border-radius:10px;border:0;background:var(--green);color:#fff;font-weight:700;cursor:pointer}
+.empty{color:var(--muted);font-size:14px;padding:6px 0}
+
+/* ===== 04 Christmas Day ===== */
+.lunch{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--red);color:#fff;border-radius:16px;padding:14px 18px;margin-bottom:16px}
+.lunch label{font-family:var(--display);font-weight:800;font-size:20px}
+.lunch input{min-height:46px;border-radius:12px;border:0;padding:6px 12px;font-size:18px;font-weight:700;color:var(--ink)}
+.timeline{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.timeline li{display:grid;grid-template-columns:92px 1fr auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.timeline .t{font-family:var(--display);font-weight:800;color:var(--green);font-size:18px}
+.timeline .t small{display:block;font-family:var(--body);font-weight:600;font-size:12px;color:var(--muted)}
+.timeline li.lunchtime{background:var(--red);color:#fff;border-radius:12px;padding:12px;border:0;margin:6px 0}
+.timeline li.lunchtime .t{color:var(--gold-l)}.timeline li.lunchtime .t small{color:#F3E9D2}
+.timeline li.lunchtime .tick{border-color:#fff;background:transparent}
+.timeline li.done .what{text-decoration:line-through;color:var(--muted)}
+.timeline li.lunchtime.done .what{color:#F3E9D2}
+
+/* ===== 05 Shopping ===== */
+.shop-cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media (max-width:860px){.shop-cats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.shop-cats{grid-template-columns:minmax(0,1fr)}}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+@media (max-width:860px){.courses{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.courses{grid-template-columns:minmax(0,1fr)}}
+.mini-inputs{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.mini-inputs label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.mini-inputs input{min-height:44px;padding:6px 12px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;width:170px;background:#fff}
+
+/* ===== 06 Ham ===== */
+.ham-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:16px;align-items:start}
+@media (max-width:760px){.ham-grid{grid-template-columns:minmax(0,1fr)}}
+.ham-art{background:var(--gold-tint);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;padding:12px}
+.ham-art svg{width:100%;max-width:420px;height:auto}
+.macros{background:var(--green);color:#fff;border-radius:var(--radius);padding:16px;margin-top:16px}
+.macros-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px}
+.macros-h b{font-family:var(--display);font-size:20px;color:var(--gold-l)}
+.macros-h small{color:#D7E5DB}
+.mac{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mac div{background:rgba(255,255,255,.12);border-radius:12px;padding:10px 6px;text-align:center}
+.mac b{display:block;font-family:var(--display);font-size:24px}
+.mac small{font-size:12.5px;color:#D7E5DB}
+.macros p{font-size:13px;color:#E6EFE9;margin-top:10px;line-height:1.5}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.step{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;cursor:pointer;font-size:15px}
+.step i{flex:none;font-style:normal;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-content:center;font-weight:800;font-family:var(--display)}
+.step[aria-pressed="true"]{background:var(--green-tint);border-color:#B9D2C1}
+.step[aria-pressed="true"] i{background:var(--green)}
+.step[aria-pressed="true"] span{text-decoration:line-through;text-decoration-color:rgba(27,36,32,.4);color:var(--muted)}
+.timebox{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.timebox div{background:var(--green-tint);border-radius:12px;padding:8px 10px}
+.timebox small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.timebox b{color:var(--green)}
+
+/* ===== 07 Post ===== */
+.post-table{width:100%;border-collapse:collapse;font-size:15px}
+.post-table th{text-align:left;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--red);padding:8px 6px;border-bottom:2px solid var(--gold-line)}
+.post-table td{padding:9px 6px;border-bottom:1px solid #EAD9A8;vertical-align:top}
+.post-table td.d{font-weight:700;white-space:nowrap}
+.status{display:inline-block;font-size:12px;font-weight:800;border-radius:99px;padding:3px 9px;white-space:nowrap}
+.status.ok{background:var(--green-tint);color:var(--green)}
+.status.soon{background:var(--gold-l);color:var(--ink)}
+.status.today{background:var(--red);color:#fff}
+.status.gone{background:#ECEFED;color:#69736E}
+tr.passed td{color:#7A847F}tr.passed td.d{text-decoration:line-through}
+.table-scroll{overflow-x:auto}
+.intl td.gone{color:#8B948F;text-decoration:line-through}
+.note{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.5}
+.bullets{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:14.5px}
+textarea{width:100%;min-height:90px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;font-size:15px;resize:vertical}
+
+/* ===== Footer ===== */
+.share{background:var(--green);color:#fff;border-radius:24px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:48px}
+.share h2{font-size:28px}
+.share p{color:#E6EFE9;margin-top:6px}
+footer{padding:40px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+footer img{width:64px;height:64px;margin:0 auto 10px;object-fit:contain}
+footer .reset{background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;font-size:13px;margin-top:10px;min-height:36px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,40px);opacity:0;background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;font-size:14px;z-index:90;transition:all .3s;pointer-events:none}
+.toast.show{transform:translate(-50%,0);opacity:1}
+</style>
+</head>
+<body class="locked">
+
+<!-- ============ GIFT-WRAP GATE ============ -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="paper paper-l" aria-hidden="true"></div>
+  <div class="paper paper-r" aria-hidden="true"></div>
+  <div class="ribbon ribbon-v" aria-hidden="true"></div>
+  <div class="ribbon ribbon-h" aria-hidden="true"></div>
+  <svg class="bow" viewBox="0 0 170 120" aria-hidden="true">
+    <defs><linearGradient id="gbow" x1="0" x2="1"><stop offset="0" stop-color="#B98C17"/><stop offset=".5" stop-color="#F4DA8A"/><stop offset="1" stop-color="#B98C17"/></linearGradient></defs>
+    <path d="M85 60 C55 20 10 10 14 48 C17 76 60 74 85 60Z" fill="url(#gbow)"/>
+    <path d="M85 60 C115 20 160 10 156 48 C153 76 110 74 85 60Z" fill="url(#gbow)"/>
+    <path d="M80 66 L52 116 L68 110 L76 120 L88 70Z" fill="#C99A1F"/>
+    <path d="M90 66 L118 116 L102 110 L94 120 L82 70Z" fill="#C99A1F"/>
+    <ellipse cx="85" cy="60" rx="16" ry="14" fill="#E3B840"/>
+    <path d="M30 40 C40 34 56 38 70 52" stroke="#FFF1C2" stroke-width="3" fill="none" opacity=".6" stroke-linecap="round"/>
+  </svg>
+  <div class="gate-inner">
+    <form class="tag" id="gate-form" novalidate>
+      <p class="tag-to">To: a very busy mum</p>
+      <h1 id="gate-title">Your Christmas guide is wrapped and waiting</h1>
+      <p class="lead">Pop in your name and email to unwrap it. It's free, and it's yours to keep.</p>
+      <div class="field"><label for="g-name">First name</label><input id="g-name" name="name" type="text" autocomplete="given-name" required maxlength="80"></div>
+      <div class="field"><label for="g-email">Email</label><input id="g-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254"></div>
+      <div class="hp" aria-hidden="true"><label for="g-company">Company</label><input id="g-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+      <button class="btn btn-red" type="submit" id="g-btn">Unwrap my gift</button>
+      <p class="err" id="g-err" role="alert"></p>
+      <p class="fine">By unwrapping, you'll get the guide plus my emails with tips and offers. Unsubscribe anytime. I'll never share your details.</p>
+      <p class="tag-from">From: Jayme x</p>
+    </form>
+  </div>
+</div>
+
+<!-- ============ GUIDE ============ -->
+<div id="guide">
+<div class="candy" aria-hidden="true"></div>
+<header class="hero">
+  <svg class="garland" viewBox="0 0 430 270" aria-hidden="true">
+    <g stroke="#E3C060" stroke-width="1.5"><line x1="100" y1="0" x2="100" y2="80"/><line x1="165" y1="0" x2="165" y2="44"/><line x1="205" y1="0" x2="205" y2="96"/><line x1="290" y1="0" x2="290" y2="150"/><line x1="345" y1="0" x2="345" y2="62"/><line x1="405" y1="0" x2="405" y2="120"/></g>
+    <rect x="94" y="79" width="12" height="9" rx="2" fill="#E3C060"/><circle cx="100" cy="107" r="20" fill="#B3261E"/><path d="M82 111 Q100 120 118 111" stroke="#EBC860" stroke-width="3" fill="none"/>
+    <path d="M165 46 C155 34 143 42 151 50 C156 54 162 51 165 48Z" fill="#B3261E"/><path d="M165 46 C175 34 187 42 179 50 C174 54 168 51 165 48Z" fill="#B3261E"/><circle cx="165" cy="48" r="4" fill="#8E1B1B"/>
+    <ellipse cx="156" cy="76" rx="6" ry="17" transform="rotate(28 156 76)" fill="#6FB27F"/><ellipse cx="174" cy="76" rx="6" ry="17" transform="rotate(-28 174 76)" fill="#5BA06C"/><ellipse cx="165" cy="92" rx="5" ry="15" fill="#4E9460"/>
+    <circle cx="160" cy="67" r="4" fill="#fff"/><circle cx="170" cy="67" r="4" fill="#fff"/><circle cx="165" cy="74" r="4" fill="#fff"/>
+    <rect x="198" y="95" width="14" height="10" rx="2" fill="#E3C060"/><circle cx="205" cy="128" r="24" fill="#D4A62A"/><path d="M183 132 Q205 142 227 132" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>
+    <rect x="282" y="149" width="16" height="11" rx="2" fill="#E3C060"/><circle cx="290" cy="189" r="30" fill="#B3261E"/><path d="M262 194 Q290 207 318 194" stroke="#EBC860" stroke-width="3.5" fill="none"/><path d="M264 180 Q290 168 316 180" stroke="#EBC860" stroke-width="2" fill="none"/>
+    <rect x="339" y="61" width="12" height="9" rx="2" fill="#E3C060"/><circle cx="345" cy="91" r="22" fill="#F6EFE0"/><path d="M325 95 Q345 104 365 95" stroke="#B3261E" stroke-width="3" fill="none"/>
+    <rect x="400" y="119" width="10" height="8" rx="2" fill="#E3C060"/><circle cx="405" cy="144" r="18" fill="#D4A62A"/><path d="M389 147 Q405 154 421 147" stroke="#B3261E" stroke-width="2.5" fill="none"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="brand"><img src="https://storage.mlcdn.com/account_image/2570476/nBz7qznFrx8Ep6RFVasIzVQ8p0K4liUfB18wx3bk.png" alt="Jayme Burton Coaching logo" width="56" height="56"><span>Jayme Burton Coaching</span></div>
+      <p class="hello" id="hello">Merry Christmas!</p>
+      <h1>The Busy Mum Christmas Guide</h1>
+      <p class="sub">Get Christmas sorted, stay (mostly) sane, and keep moving through the silly season. Everything you tick or type saves on this phone.</p>
+      <div class="pills"><span class="pill pill-red">1–25 December</span><span class="pill">No-equipment workout</span><span class="pill">2026 post dates</span></div>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#countdown" id="today-btn">Start with today's job</a>
+        <a class="btn btn-ghost" href="/xmasguide/assets/Busy-Mum-Christmas-Planner.pdf" download>Printable PDF</a>
+      </div>
+    </div>
+    <figure class="photo">
+      <img src="/xmasguide/assets/jayme-eggnog.jpg" alt="Jayme in reindeer antlers pouring eggnog in front of a Christmas tree" width="1000" height="1333">
+      <figcaption>Cheers to a calmer Christmas!</figcaption>
+      <div class="sleeps" id="sleeps" aria-live="polite"><b id="sleeps-n">25</b><small id="sleeps-l">SLEEPS</small></div>
+    </figure>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Guide sections">
+  <ol>
+    <li><a href="#countdown"><span>01</span> Countdown</a></li>
+    <li><a href="#workout"><span>02</span> Workout</a></li>
+    <li><a href="#gifts"><span>03</span> Gifts</a></li>
+    <li><a href="#day"><span>04</span> Christmas Day</a></li>
+    <li><a href="#food"><span>05</span> Menu &amp; shopping</a></li>
+    <li><a href="#ham"><span>06</span> The ham</a></li>
+    <li><a href="#post"><span>07</span> Post &amp; cards</a></li>
+  </ol>
+</nav>
+
+<main class="wrap">
+
+<!-- 01 COUNTDOWN -->
+<section class="sec" id="countdown" aria-labelledby="h-countdown">
+  <div class="sec-head"><span class="num">01</span><div><h2 id="h-countdown">25 Days to Christmas</h2><p>One small job a day from 1 December. Tick the box when it's done, and the circle when you've moved. A walk counts!</p></div></div>
+  <div class="progress"><span id="cd-jobs">0/25 jobs</span><div class="bar"><i id="cd-bar"></i></div><span id="cd-moves">0/25 moves</span></div>
+  <div class="days" id="days"></div>
+</section>
+
+<!-- 02 WORKOUT -->
+<section class="sec" id="workout" aria-labelledby="h-workout">
+  <div class="sec-head"><span class="num">02</span><div><h2 id="h-workout">Living Room Workout</h2><p>No equipment and no driving anywhere. Pick your time, put the carols on and press start.</p></div></div>
+  <div class="stack">
+    <div class="times" role="group" aria-label="Choose your workout length">
+      <button class="time" data-min="10" aria-pressed="false"><b>10 min</b><span>Warm-up + 1 round</span></button>
+      <button class="time" data-min="20" aria-pressed="true"><b>20 min</b><span>Warm-up + 2 rounds + cool-down</span></button>
+      <button class="time" data-min="30" aria-pressed="false"><b>30 min</b><span>Warm-up + 4 rounds + cool-down</span></button>
+    </div>
+    <div class="grid2">
+      <div class="card card-green"><h3>Warm-up · 3 min</h3><div class="list-rows"><div><span>March on the spot</span><b>1 min</b></div><div><span>Arm circles, forwards and back</span><b>30 sec</b></div><div><span>Hip circles</span><b>30 sec</b></div><div><span>Slow bodyweight squats</span><b>1 min</b></div></div></div>
+      <div class="card card-gold"><h3>Cool-down · 3 min</h3><div class="list-rows"><div><span>Child's pose</span><b>1 min</b></div><div><span>Kneeling hip flexor stretch</span><b>30 sec each</b></div><div><span>Chest stretch in a doorway</span><b>30 sec</b></div><div><span>Big breaths, then a glass of water</span><b>✓</b></div></div></div>
+    </div>
+    <div class="timer" id="timer" aria-live="polite">
+      <p class="phase" id="t-phase">The circuit · 40 sec on, 20 sec rest</p>
+      <p class="mvname" id="t-move">Ready when you are</p>
+      <p class="clock" id="t-clock">0:40</p>
+      <p class="meta" id="t-meta">2 rounds of 6 moves</p>
+      <div class="timer-ctrls">
+        <button class="btn btn-gold" id="t-start">Start</button>
+        <button class="btn btn-ghost btn-sm" id="t-skip">Skip</button>
+        <button class="btn btn-ghost btn-sm" id="t-reset">Reset</button>
+        <button class="btn btn-ghost btn-sm" id="t-sound" aria-pressed="true">Sound on</button>
+      </div>
+      <div class="ring" id="t-ring"></div>
+    </div>
+    <div class="moves" id="moves"></div>
+    <div class="card card-gold">
+      <h3>12 workouts of Christmas</h3>
+      <p>Tap a bauble each time you do the workout. Can you light up all 12 before New Year?</p>
+      <div class="baubles" id="baubles"></div>
+      <p class="note" id="bauble-msg"></p>
+    </div>
+    <p class="note">Pregnant, newly postnatal or coming back from injury? Check with your GP or a women's health physio first, choose the easier options, and stop if anything hurts or doesn't feel right.</p>
+  </div>
+</section>
+
+<!-- 03 GIFTS -->
+<section class="sec" id="gifts" aria-labelledby="h-gifts">
+  <div class="sec-head"><span class="num">03</span><div><h2 id="h-gifts">Gift &amp; Budget Tracker</h2><p>Set the budget first, then shop to it. The totals add up as you go.</p></div></div>
+  <div class="budget-in"><label for="budget">My total budget $</label><input id="budget" type="number" inputmode="decimal" min="0" step="1" placeholder="0"></div>
+  <div class="rows" id="gift-rows"></div>
+  <button class="btn btn-line btn-sm add-row" id="gift-add">+ Add a person</button>
+  <div class="totals"><div class="tot"><small>Planned</small><b id="t-planned">$0</b></div><div class="tot"><small>Spent</small><b id="t-spent">$0</b></div><div class="tot" id="t-left-box"><small>Left in budget</small><b id="t-left">$0</b></div></div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card card-gold"><h3>Stocking fillers</h3><div data-list="stockings" data-ph="Add a stocking filler"></div></div>
+    <div class="card card-gold"><h3>Teachers, coaches &amp; extras</h3><div data-list="teachers" data-ph="Add a person or gift"></div></div>
+  </div>
+</section>
+
+<!-- 04 CHRISTMAS DAY -->
+<section class="sec" id="day" aria-labelledby="h-day">
+  <div class="sec-head"><span class="num">04</span><div><h2 id="h-day">Christmas Day Timeline</h2><p>Tell me when you're eating and I'll work out the rest. Times are a guide, so adjust to your menu.</p></div></div>
+  <div class="lunch"><label for="lunch">We're eating at</label><input id="lunch" type="time" value="12:30"></div>
+  <div class="grid2">
+    <div class="card"><h3>On the day</h3><ol class="timeline" id="timeline"></ol></div>
+    <div class="stack">
+      <div class="card card-green"><span class="eyebrow">A few days before</span><div data-fixed="before1"></div></div>
+      <div class="card card-green"><span class="eyebrow">Christmas Eve</span><div data-fixed="before2"></div></div>
+      <div class="card card-gold"><span class="eyebrow">Christmas morning</span><div data-fixed="before3"></div></div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Food the family is bringing</h3><div class="rows" id="family-rows"></div><button class="btn btn-line btn-sm add-row" id="family-add">+ Add a dish</button></div>
+</section>
+
+<!-- 05 MENU & SHOPPING -->
+<section class="sec" id="food" aria-labelledby="h-food">
+  <div class="sec-head"><span class="num">05</span><div><h2 id="h-food">Christmas Menu &amp; Shopping List</h2><p>Plan the food, share the load, and do one big shop instead of five little ones.</p></div></div>
+  <div class="mini-inputs"><label>Guests<input type="number" min="0" inputmode="numeric" data-field="guests"></label><label>Shop day<input type="text" data-field="shopDay" placeholder="e.g. Tue 22 Dec"></label></div>
+  <h3 style="font-size:22px;color:var(--green);margin-bottom:10px">The menu</h3>
+  <div class="courses">
+    <div class="card"><span class="eyebrow">Nibbles &amp; starters</span><div data-list="m-starters" data-ph="Add"></div></div>
+    <div class="card"><span class="eyebrow">Mains</span><div data-list="m-mains" data-ph="Add"></div></div>
+    <div class="card"><span class="eyebrow">Sides &amp; salads</span><div data-list="m-sides" data-ph="Add"></div></div>
+    <div class="card"><span class="eyebrow">Desserts</span><div data-list="m-desserts" data-ph="Add"></div></div>
+    <div class="card"><span class="eyebrow">Drinks</span><div data-list="m-drinks" data-ph="Add"></div></div>
+  </div>
+  <div class="card card-gold" style="margin-top:16px"><h3>Dietary needs &amp; allergies</h3><div class="rows" id="diet-rows"></div><button class="btn btn-line btn-sm add-row" id="diet-add">+ Add a guest</button></div>
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:28px 0 12px">
+    <h3 style="font-size:22px;color:var(--green)">Shopping list</h3>
+    <button class="btn btn-red btn-sm" id="copy-shop">Copy or share my list</button>
+  </div>
+  <div class="shop-cats">
+    <div class="card card-green"><span class="eyebrow" style="color:var(--green)">Fruit &amp; veg</span><div data-list="s-fruit" data-ph="Add an item"></div></div>
+    <div class="card card-green"><span class="eyebrow" style="color:var(--green)">Meat &amp; seafood</span><div data-list="s-meat" data-ph="Add an item"></div></div>
+    <div class="card card-green"><span class="eyebrow" style="color:var(--green)">Dairy &amp; fridge</span><div data-list="s-dairy" data-ph="Add an item"></div></div>
+    <div class="card card-green"><span class="eyebrow" style="color:var(--green)">Pantry &amp; baking</span><div data-list="s-pantry" data-ph="Add an item"></div></div>
+    <div class="card card-green"><span class="eyebrow" style="color:var(--green)">Drinks &amp; ice</span><div data-list="s-drinks" data-ph="Add an item"></div></div>
+    <div class="card card-gold"><span class="eyebrow">Party extras</span><p class="note" style="margin-top:2px">Napkins, foil, bin bags, sunscreen</p><div data-list="s-party" data-ph="Add an item"></div></div>
+  </div>
+</section>
+
+<!-- 06 HAM -->
+<section class="sec" id="ham" aria-labelledby="h-ham">
+  <div class="sec-head"><span class="num">06</span><div><h2 id="h-ham">Maple &amp; Orange Glazed Ham</h2><p>The Christmas centrepiece, made simple. Serves about 20, and the leftovers are gold.</p></div></div>
+  <div class="ham-grid">
+    <div>
+      <div class="ham-art">
+        <svg role="img" aria-label="Illustration of a glazed Christmas ham on a platter with orange slices, cherries and rosemary" viewBox="0 0 320 220">
+          <defs><clipPath id="hamClip"><path d="M38 150 C26 104 56 58 118 46 C170 36 222 54 248 90 C256 102 258 116 252 128 C236 158 190 172 132 174 C86 176 48 170 38 150 Z"/></clipPath></defs>
+          <ellipse cx="160" cy="180" rx="152" ry="34" fill="#fff" stroke="#D4A62A" stroke-width="4"/><ellipse cx="160" cy="176" rx="128" ry="24" fill="#F6EFE0"/>
+          <path d="M234 94 C258 92 278 99 290 107 C296 112 296 121 289 126 C276 133 258 134 240 132 Z" fill="#B9581F"/>
+          <rect x="270" y="99" width="9" height="31" rx="2" fill="#B3261E" transform="rotate(8 274 114)"/>
+          <ellipse cx="298" cy="116" rx="9" ry="12" fill="#F3E6C8" stroke="#D8C69C" stroke-width="2"/>
+          <path d="M38 150 C26 104 56 58 118 46 C170 36 222 54 248 90 C256 102 258 116 252 128 C236 158 190 172 132 174 C86 176 48 170 38 150 Z" fill="#C8682A"/>
+          <g clip-path="url(#hamClip)"><path d="M40 160 C80 176 180 178 252 128 L260 200 L20 200 Z" fill="#A4511C" opacity=".45"/>
+            <g stroke="#7E3510" stroke-width="1.6" opacity=".5"><line x1="80" y1="0" x2="-150" y2="230"/><line x1="120" y1="0" x2="-110" y2="230"/><line x1="160" y1="0" x2="-70" y2="230"/><line x1="200" y1="0" x2="-30" y2="230"/><line x1="240" y1="0" x2="10" y2="230"/><line x1="280" y1="0" x2="50" y2="230"/><line x1="320" y1="0" x2="90" y2="230"/><line x1="360" y1="0" x2="130" y2="230"/><line x1="400" y1="0" x2="170" y2="230"/><line x1="440" y1="0" x2="210" y2="230"/><line x1="-120" y1="0" x2="110" y2="230"/><line x1="-80" y1="0" x2="150" y2="230"/><line x1="-40" y1="0" x2="190" y2="230"/><line x1="0" y1="0" x2="230" y2="230"/><line x1="40" y1="0" x2="270" y2="230"/><line x1="80" y1="0" x2="310" y2="230"/><line x1="120" y1="0" x2="350" y2="230"/><line x1="160" y1="0" x2="390" y2="230"/></g></g>
+          <path d="M66 96 C88 68 128 54 172 56" stroke="#E8A062" stroke-width="10" stroke-linecap="round" fill="none" opacity=".55"/>
+          <g fill="#4A2A14"><circle cx="100" cy="60" r="2.6"/><circle cx="140" cy="60" r="2.6"/><circle cx="180" cy="60" r="2.6"/><circle cx="80" cy="80" r="2.6"/><circle cx="120" cy="80" r="2.6"/><circle cx="160" cy="80" r="2.6"/><circle cx="200" cy="80" r="2.6"/><circle cx="60" cy="100" r="2.6"/><circle cx="100" cy="100" r="2.6"/><circle cx="140" cy="100" r="2.6"/><circle cx="180" cy="100" r="2.6"/><circle cx="220" cy="100" r="2.6"/><circle cx="80" cy="120" r="2.6"/><circle cx="120" cy="120" r="2.6"/><circle cx="160" cy="120" r="2.6"/><circle cx="200" cy="120" r="2.6"/><circle cx="240" cy="120" r="2.6"/><circle cx="60" cy="140" r="2.6"/><circle cx="100" cy="140" r="2.6"/><circle cx="140" cy="140" r="2.6"/><circle cx="180" cy="140" r="2.6"/><circle cx="220" cy="140" r="2.6"/><circle cx="80" cy="160" r="2.6"/><circle cx="120" cy="160" r="2.6"/><circle cx="160" cy="160" r="2.6"/></g>
+          <circle cx="66" cy="188" r="17" fill="#F29B30"/><circle cx="66" cy="188" r="13" fill="#FBC779"/><g stroke="#F29B30" stroke-width="1.4"><line x1="66" y1="175" x2="66" y2="201"/><line x1="53" y1="188" x2="79" y2="188"/><line x1="57" y1="179" x2="75" y2="197"/><line x1="75" y1="179" x2="57" y2="197"/></g>
+          <circle cx="252" cy="190" r="16" fill="#F29B30"/><circle cx="252" cy="190" r="12" fill="#FBC779"/><g stroke="#F29B30" stroke-width="1.4"><line x1="252" y1="178" x2="252" y2="202"/><line x1="240" y1="190" x2="264" y2="190"/><line x1="244" y1="182" x2="260" y2="198"/><line x1="260" y1="182" x2="244" y2="198"/></g>
+          <g stroke="#3C7A4E" stroke-width="2" fill="none" stroke-linecap="round"><path d="M96 196 C112 188 130 186 146 188"/><path d="M182 196 C196 190 212 190 228 194"/></g>
+          <g fill="#3C7A4E"><ellipse cx="104" cy="189" rx="6" ry="2" transform="rotate(-40 104 189)"/><ellipse cx="106" cy="195" rx="6" ry="2" transform="rotate(30 106 195)"/><ellipse cx="118" cy="185" rx="6" ry="2" transform="rotate(-40 118 185)"/><ellipse cx="121" cy="192" rx="6" ry="2" transform="rotate(30 121 192)"/><ellipse cx="133" cy="184" rx="6" ry="2" transform="rotate(-40 133 184)"/><ellipse cx="192" cy="189" rx="6" ry="2" transform="rotate(-40 192 189)"/><ellipse cx="207" cy="186" rx="6" ry="2" transform="rotate(-40 207 186)"/><ellipse cx="210" cy="193" rx="6" ry="2" transform="rotate(30 210 193)"/></g>
+          <g stroke="#3C7A4E" stroke-width="1.5" fill="none"><path d="M162 172 C164 182 168 188 158 196"/><path d="M162 172 C166 184 174 190 176 198"/></g>
+          <circle cx="157" cy="199" r="6.5" fill="#B3261E"/><circle cx="177" cy="200" r="6.5" fill="#B3261E"/>
+        </svg>
+      </div>
+      <div class="macros">
+        <div class="macros-h"><b>Macros per serve</b><small>150 g ham + glaze</small></div>
+        <div class="mac"><div><b>250</b><small>Calories</small></div><div><b>28 g</b><small>Protein</small></div><div><b>8 g</b><small>Carbs</small></div><div><b>12 g</b><small>Fat</small></div></div>
+        <p>That's about 1040 kJ. Ham is salty (about 1.4 g sodium per serve), so load the rest of your plate with salad and veg. Estimates use a supermarket leg ham label with the glaze shared across 20 serves. Brands vary, so check yours, and trim the fat for a leaner plate.</p>
+      </div>
+    </div>
+    <div class="stack">
+      <div class="card">
+        <h3>Ingredients</h3>
+        <span class="eyebrow">The ham</span><div data-fixed="ham1"></div>
+        <span class="eyebrow" style="display:block;margin-top:8px">Maple &amp; orange glaze</span><div data-fixed="ham2"></div>
+        <span class="eyebrow" style="display:block;margin-top:8px">To serve</span><div data-fixed="ham3"></div>
+        <div class="timebox"><div><small>Prep</small><b>20 min</b></div><div><small>Bake</small><b>1½ hrs</b></div><div><small>Rest</small><b>15 min</b></div></div>
+      </div>
+      <div><h3 style="font-size:22px;color:var(--green);margin-bottom:10px">Method <small style="font-family:var(--body);font-size:14px;color:var(--muted);font-weight:500">· tap a step when it's done</small></h3><ol class="steps" id="ham-steps"></ol></div>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card card-gold"><h3>Make it ahead</h3><p>Make the glaze up to 3 days ahead and keep it in the fridge. Oven full on the day? Bake the ham on Christmas Eve and serve it cold.</p></div>
+    <div class="card card-green"><h3>Leftovers</h3><p>Store in the fridge in a ham bag or clean pillowcase soaked in water and a splash of vinegar. Re-soak every few days. Try ham salad wraps, a veggie frittata, or pea and ham soup with the bone.</p></div>
+  </div>
+</section>
+
+<!-- 07 POST & CARDS -->
+<section class="sec" id="post" aria-labelledby="h-post">
+  <div class="sec-head"><span class="num">07</span><div><h2 id="h-post">Christmas Post, Cards &amp; Wrapping</h2><p>Australia Post's last days to post for Christmas 2026, with a live countdown, plus trackers for everything you send.</p></div></div>
+  <div class="card card-gold">
+    <h3>Within Australia</h3>
+    <div class="table-scroll"><table class="post-table"><thead><tr><th>Service</th><th>Last day to post</th><th>Status</th></tr></thead><tbody id="dom-body"></tbody></table></div>
+    <p class="note">Posting by these dates aims for delivery by Christmas Day in metro areas. *Between Qld and Tas, post Parcel Post by Fri 18 Dec. Exact WA and NT dates depend on where you're sending from and to; check auspost.com.au/christmas.</p>
+  </div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card">
+      <h3>Sending overseas</h3>
+      <div class="table-scroll"><table class="post-table intl"><thead><tr><th>Destination</th><th>Express</th><th>Standard</th><th>Economy</th></tr></thead><tbody id="intl-body"></tbody></table></div>
+      <p class="note">Crossed-out dates have passed.</p>
+    </div>
+    <div class="card card-green"><h3>Good to know</h3><ul class="bullets"><li>Post office counter cut-off is 2.30 pm.</li><li>Regional or rural? Allow a few extra days.</li><li>Sending overseas from SA, Tas or NT? Add 2 business days for Express, 5 for Standard and Economy.</li><li>Missed a date? It still goes out fast, but may arrive after Christmas.</li></ul></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Parcel tracker</h3><div class="rows" id="parcel-rows"></div><button class="btn btn-line btn-sm add-row" id="parcel-add">+ Add a parcel</button></div>
+  <div class="grid2" style="margin-top:16px">
+    <div class="card"><h3>Christmas card list</h3><div class="rows" id="card-rows"></div><button class="btn btn-line btn-sm add-row" id="card-add">+ Add a name</button></div>
+    <div class="stack">
+      <div class="card card-gold"><h3>Wrapping kit</h3><div data-fixed="wrapkit"></div></div>
+      <div class="card card-green"><h3>Where I hid the presents</h3><label class="sr" for="hiding">Where I hid the presents</label><textarea id="hiding" data-field="hiding" placeholder="Top of the wardrobe, behind the..."></textarea></div>
+    </div>
+  </div>
+</section>
+
+<section class="share" aria-labelledby="h-share">
+  <div><h2 id="h-share">Know a mum who needs this?</h2><p>Send her the guide. She'll get her own copy to fill in.</p></div>
+  <button class="btn btn-gold" id="share-btn">Share the guide</button>
+</section>
+</main>
+
+<footer>
+  <img src="https://storage.mlcdn.com/account_image/2570476/nBz7qznFrx8Ep6RFVasIzVQ8p0K4liUfB18wx3bk.png" alt="" width="64" height="64">
+  <p><strong>Jayme Burton Coaching</strong> · Made with love for busy mums</p>
+  <p>Everything you type is saved on this device only.</p>
+  <button class="reset" id="reset">Clear my planner</button>
+</footer>
+<div class="candy" aria-hidden="true"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+var KEY = 'jb-xmas-guide-2026';
+var API = '/xmasguide/api/subscribe';
+var PREVIEW = !!window.JB_PREVIEW;
+var YEAR = 2026;
+
+/* ---------- state ---------- */
+var state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { state = {}; }
+var saveTimer = null;
+function save(){ clearTimeout(saveTimer); saveTimer = setTimeout(function(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }, 250); }
+function get(k, d){ return Object.prototype.hasOwnProperty.call(state, k) ? state[k] : d; }
+function set(k, v){ state[k] = v; save(); }
+function $(id){ return document.getElementById(id); }
+function el(tag, cls, text){ var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+function toast(msg){ var t = $('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(function(){ t.classList.remove('show'); }, 2400); }
+
+/* ---------- gate ---------- */
+var params = new URLSearchParams(location.search);
+if (params.get('opened') === '1') { set('unlocked', true); }
+function openGuide(animated){
+  var gate = $('gate');
+  document.body.classList.remove('locked');
+  if (!animated || !gate) { if (gate) gate.remove(); return; }
+  gate.classList.add('opening');
+  confetti();
+  setTimeout(function(){ gate.remove(); var h = document.querySelector('.hero h1'); if (h) { h.setAttribute('tabindex','-1'); h.focus({preventScroll:true}); } }, 1500);
+}
+function confetti(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var colours = ['#B3261E','#EBC860','#1F5641','#FFFFFF','#D4A62A'];
+  for (var i = 0; i < 70; i++) {
+    var c = el('div','confetti');
+    c.style.left = (Math.random()*100) + 'vw';
+    c.style.background = colours[i % colours.length];
+    c.style.setProperty('--dx', ((Math.random()-.5)*160) + 'px');
+    c.style.setProperty('--rot', (Math.random()*720) + 'deg');
+    c.style.animationDuration = (1.6 + Math.random()*1.4) + 's';
+    c.style.animationDelay = (Math.random()*0.4) + 's';
+    document.body.appendChild(c);
+    (function(n){ setTimeout(function(){ n.remove(); }, 3600); })(c);
+  }
+}
+function setHello(){ var n = get('name',''); $('hello').textContent = n ? ('Merry Christmas, ' + n + '!') : 'Merry Christmas!'; }
+setHello();
+if (get('unlocked', false)) { openGuide(false); }
+else {
+  var form = $('gate-form');
+  setTimeout(function(){ try { $('g-name').focus({preventScroll:true}); } catch(e){} }, 300);
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = $('g-name').value.trim(), email = $('g-email').value.trim(), hp = $('g-company').value;
+    var err = $('g-err'); err.textContent = '';
+    if (!name) { err.textContent = 'Please add your first name.'; $('g-name').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = 'Please check your email address.'; $('g-email').focus(); return; }
+    var btn = $('g-btn'); btn.disabled = true; btn.textContent = 'Unwrapping...';
+    var done = function(){ set('unlocked', true); set('name', name.split(' ')[0].slice(0,40)); setHello(); openGuide(true); };
+    if (PREVIEW) { setTimeout(done, 500); return; }
+    fetch(API, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ name:name, email:email, company:hp }) })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return { ok:r.ok, j:j }; }); })
+      .then(function(res){
+        if (res.ok) { done(); return; }
+        err.textContent = (res.j && res.j.error) || 'Something went wrong. Please try again.';
+        btn.disabled = false; btn.textContent = 'Unwrap my gift';
+      })
+      .catch(function(){ err.textContent = 'No connection. Please check your internet and try again.'; btn.disabled = false; btn.textContent = 'Unwrap my gift'; });
+  });
+}
+
+/* ---------- dates ---------- */
+var now = new Date();
+var today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+function daysUntil(y,m,d){ return Math.round((new Date(y,m,d) - today0) / 86400000); }
+(function(){
+  var n = daysUntil(YEAR, 11, 25);
+  if (n > 0) { $('sleeps-n').textContent = n; $('sleeps-l').textContent = n === 1 ? 'SLEEP' : 'SLEEPS'; }
+  else if (n === 0) { $('sleeps-n').textContent = '🎄'; $('sleeps-l').textContent = "IT'S HERE!"; }
+  else { $('sleeps').style.display = 'none'; }
+})();
+
+/* ---------- shared widgets ---------- */
+// Fixed checklist (items set by me, ticks saved)
+var FIXED = {
+  before1: ['Check the thawing time on any frozen meat','Do the big shop','Buy ice, foil and takeaway containers','Clear fridge space and chill the drinks'],
+  before2: ['Make the pavlova or trifle base','Prep salads, dressings and stuffing','Pick up the seafood and keep it cold','Set the table and lay out platters'],
+  before3: ['10-minute family walk or quick workout before it gets busy','Easy grab-and-go breakfast',"Check who's bringing what"],
+  ham1: ['1 half leg ham, bone in, fully cooked (about 4–5 kg)','About 40 whole cloves'],
+  ham2: ['½ cup (125 ml) pure maple syrup','½ cup (125 ml) fresh orange juice','Finely grated zest of 1 orange','2 tbsp Dijon mustard'],
+  ham3: ['Orange slices, cherries and fresh rosemary'],
+  wrapkit: ['Wrapping paper','Sticky tape (more than you think)','Gift tags and a good pen','Ribbon or twine','Scissors that actually cut','Gift bags and tissue paper','Boxes for awkward shapes','Batteries for the toys','A spare gift for surprise visitors']
+};
+document.querySelectorAll('[data-fixed]').forEach(function(host){
+  var key = host.getAttribute('data-fixed'), ticks = get('fx-' + key, {});
+  FIXED[key].forEach(function(text, i){
+    var lab = el('label','chk'), cb = el('input'); cb.type = 'checkbox'; cb.checked = !!ticks[i];
+    cb.addEventListener('change', function(){ ticks[i] = cb.checked; set('fx-' + key, ticks); });
+    lab.appendChild(cb); lab.appendChild(el('span', null, text)); host.appendChild(lab);
+  });
+});
+
+// Free-form item lists (add / tick / delete)
+document.querySelectorAll('[data-list]').forEach(function(host){
+  var key = 'li-' + host.getAttribute('data-list'), ph = host.getAttribute('data-ph') || 'Add an item';
+  var ul = el('ul','items'), form = el('form','adder'), inp = el('input'), btn = el('button', null, 'Add');
+  inp.type = 'text'; inp.placeholder = ph; inp.maxLength = 120; inp.setAttribute('aria-label', ph); btn.type = 'submit';
+  form.appendChild(inp); form.appendChild(btn); host.appendChild(ul); host.appendChild(form);
+  function render(){
+    var items = get(key, []); ul.textContent = '';
+    items.forEach(function(it, i){
+      var li = el('li'), lab = el('label','chk'), cb = el('input'); cb.type = 'checkbox'; cb.checked = !!it.d;
+      cb.addEventListener('change', function(){ var a = get(key, []); a[i].d = cb.checked; set(key, a); });
+      lab.appendChild(cb); lab.appendChild(el('span', null, it.t));
+      var x = el('button','x','×'); x.type = 'button'; x.setAttribute('aria-label','Remove ' + it.t);
+      x.addEventListener('click', function(){ var a = get(key, []); a.splice(i,1); set(key, a); render(); });
+      li.appendChild(lab); li.appendChild(x); ul.appendChild(li);
+    });
+  }
+  form.addEventListener('submit', function(e){ e.preventDefault(); var v = inp.value.trim(); if (!v) return; var a = get(key, []); a.push({ t:v, d:false }); set(key, a); inp.value = ''; render(); inp.focus(); });
+  render();
+});
+
+// Simple saved fields
+document.querySelectorAll('[data-field]').forEach(function(inp){
+  var k = 'f-' + inp.getAttribute('data-field'); inp.value = get(k, '');
+  inp.addEventListener('input', function(){ set(k, inp.value); });
+});
+
+// Editable rows (tables)
+function rowTable(hostId, addId, key, fields, rowCls, starter, onChange){
+  var host = $(hostId);
+  if (!state[key]) { state[key] = []; for (var s = 0; s < starter; s++) state[key].push({}); }
+  function render(){
+    host.textContent = '';
+    var rows = get(key, []);
+    rows.forEach(function(r, i){
+      var row = el('div','row ' + rowCls);
+      fields.forEach(function(f){
+        var lab = el('label', f.type === 'check' ? 'cb' : null), inp = el('input');
+        if (f.type === 'check') { inp.type = 'checkbox'; inp.className = 'tick'; inp.checked = !!r[f.k]; lab.appendChild(inp); lab.appendChild(document.createTextNode(f.label)); }
+        else {
+          lab.appendChild(document.createTextNode(f.label));
+          inp.type = f.type === 'money' ? 'number' : (f.type || 'text');
+          if (f.type === 'money') { inp.inputMode = 'decimal'; inp.min = '0'; inp.step = '0.01'; inp.placeholder = '$'; }
+          if (f.ph) inp.placeholder = f.ph;
+          inp.value = r[f.k] != null ? r[f.k] : ''; lab.appendChild(inp);
+        }
+        inp.addEventListener(f.type === 'check' ? 'change' : 'input', function(){ var a = get(key, []); a[i][f.k] = f.type === 'check' ? inp.checked : inp.value; set(key, a); if (onChange) onChange(); });
+        row.appendChild(lab);
+      });
+      var del = el('button','del','×'); del.type = 'button'; del.setAttribute('aria-label','Remove row');
+      del.addEventListener('click', function(){ var a = get(key, []); a.splice(i,1); set(key, a); render(); if (onChange) onChange(); });
+      row.appendChild(del); host.appendChild(row);
+    });
+    if (!rows.length) host.appendChild(el('p','empty','Nothing here yet.'));
+  }
+  $(addId).addEventListener('click', function(){ var a = get(key, []); a.push({}); set(key, a); render(); var ins = host.querySelectorAll('.row'); var last = ins[ins.length-1]; if (last) { var f = last.querySelector('input'); if (f) f.focus(); } });
+  render(); if (onChange) onChange();
+}
+
+/* ---------- 01 countdown ---------- */
+var DAYS = ['Put up the tree and decorations','Add school and party dates to the calendar','Order photo cards or personalised gifts','Post any overseas gifts as soon as you can','Write your gift list and set a budget','15-minute plan for the week ahead','Buy teacher, coach and carer gifts','Write and address Christmas cards','Stock up on wrapping paper and tape','Plan the Christmas Day menu',"Ask guests what they're bringing","Wrap everything you've bought so far",'Weekly plan, and freeze two easy dinners','Order the ham, seafood or turkey','Book a grocery delivery or pick-up slot','Send interstate parcels early','Plan school holiday activities','Post: last day for interstate cards','Finish the gift shopping','Weekly plan, and buy batteries for the toys','Post: same-state cards and interstate parcels','Post: same-state parcels. Clear the fridge','Post: last Express Post day. Big food shop','Christmas Eve: prep ahead, then put your feet up','Merry Christmas! Family walk, then enjoy every minute'];
+var WD = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+var POSTDAYS = {18:1,21:1,22:1,23:1};
+var cd = get('cd', {});
+var daysHost = $('days'), todayIdx = -1;
+DAYS.forEach(function(job, i){
+  var d = i + 1, date = new Date(YEAR, 11, d), rec = cd[d] || {};
+  var box = el('div','day'); box.id = 'day-' + d;
+  if (POSTDAYS[d]) box.classList.add('post'); if (d === 24) box.classList.add('eve'); if (d === 25) box.classList.add('xmas');
+  var rel = daysUntil(YEAR, 11, d);
+  if (rel === 0) { box.classList.add('today'); todayIdx = d; } else if (rel < 0) box.classList.add('past');
+  var top = el('div','day-top'); top.appendChild(el('b', null, String(d))); top.appendChild(el('small', null, WD[date.getDay()]));
+  var lab = el('label','chk'), cb = el('input'); cb.type = 'checkbox'; cb.checked = !!rec.j; lab.appendChild(cb); lab.appendChild(el('span', null, job));
+  var mv = el('label','move'), mc = el('input'); mc.type = 'checkbox'; mc.checked = !!rec.m; mv.appendChild(mc); mv.appendChild(el('span', null, 'Move'));
+  function upd(){ cd[d] = { j:cb.checked, m:mc.checked }; set('cd', cd); box.classList.toggle('done', cb.checked); cdProgress(); }
+  cb.addEventListener('change', upd); mc.addEventListener('change', function(){ upd(); if (mc.checked) toast('Nice work moving today!'); });
+  box.classList.toggle('done', cb.checked);
+  box.appendChild(top); box.appendChild(lab); box.appendChild(mv); daysHost.appendChild(box);
+});
+function cdProgress(){ var j = 0, m = 0; for (var k in cd) { if (cd[k].j) j++; if (cd[k].m) m++; } $('cd-jobs').textContent = j + '/25 jobs'; $('cd-moves').textContent = m + '/25 moves'; $('cd-bar').style.width = Math.round((j + m) / 50 * 100) + '%'; }
+cdProgress();
+$('today-btn').addEventListener('click', function(e){ if (todayIdx > 0) { e.preventDefault(); var t = $('day-' + todayIdx); t.scrollIntoView({ behavior:'smooth', block:'center' }); } });
+
+/* ---------- 02 workout ---------- */
+var MOVES = [
+  { n:'Santa Squats', how:"Feet hip-width apart. Sit back like there's a chair behind you, then stand tall and squeeze.", e:'sit down to a real chair each time.', h:'add a small pulse at the bottom.' },
+  { n:'Bench Push-ups', how:'Hands on the kitchen bench or couch, body in a straight line. Lower your chest, then push away.', e:'hands on the wall.', h:'hands on the floor, knees or toes.' },
+  { n:'Reverse Lunges', how:'Step one foot back and lower both knees, then push back up to standing. Alternate legs.', e:'hold the bench for balance.', h:'pause for 2 seconds at the bottom.' },
+  { n:'Glute Bridges', how:'Lie on your back with knees bent. Squeeze your bottom and lift your hips, then lower slowly.', e:'a smaller lift.', h:'one leg at a time.' },
+  { n:'Star Jumps', how:'Jump your feet out wide as your arms reach up, then jump back in. Shine bright!', e:'step one foot out at a time, no jumping.', h:'go faster.' },
+  { n:'Dead Bugs', how:'On your back, arms up, knees bent at 90°. Slowly lower the opposite arm and leg, then swap.', e:'move your legs only.', h:'go slower and reach further.' }
+];
+MOVES.forEach(function(m, i){
+  var c = el('div','mv'), h = el('div','mv-h'); h.appendChild(el('i', null, String(i+1))); h.appendChild(el('b', null, m.n));
+  c.appendChild(h); c.appendChild(el('p', null, m.how));
+  var alt = el('div','alt'), a1 = el('span'), a2 = el('span');
+  var s1 = el('strong','e','Easier: '), s2 = el('strong','h','Harder: ');
+  a1.appendChild(s1); a1.appendChild(document.createTextNode(m.e)); a2.appendChild(s2); a2.appendChild(document.createTextNode(m.h));
+  alt.appendChild(a1); alt.appendChild(a2); c.appendChild(alt); $('moves').appendChild(c);
+});
+var ROUNDS = { 10:1, 20:2, 30:4 };
+var mins = get('wMins', 20);
+var timeBtns = document.querySelectorAll('.time');
+function pickTime(m){ mins = m; set('wMins', m); timeBtns.forEach(function(b){ b.setAttribute('aria-pressed', String(Number(b.getAttribute('data-min')) === m)); }); resetTimer(); }
+timeBtns.forEach(function(b){ b.addEventListener('click', function(){ pickTime(Number(b.getAttribute('data-min'))); }); });
+// timer
+var seq = [], idx = 0, left = 0, ticking = null, running = false, sound = get('wSound', true), actx = null;
+function buildSeq(){ seq = [{ p:'ready', n:'Get ready', s:5 }]; var r = ROUNDS[mins]; for (var k = 0; k < r; k++) MOVES.forEach(function(m, j){ seq.push({ p:'work', n:m.n, s:40, r:k+1 }); var last = (k === r-1 && j === MOVES.length-1); if (!last) seq.push({ p:'rest', n:'Rest', s:20, r:k+1, next:(j < MOVES.length-1 ? MOVES[j+1].n : MOVES[0].n) }); }); seq.push({ p:'done', n:'Workout done!', s:0 }); }
+function fmt(s){ return Math.floor(s/60) + ':' + String(s % 60).padStart(2,'0'); }
+function beep(f, d){ if (!sound) return; try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); var o = actx.createOscillator(), g = actx.createGain(); o.frequency.value = f; o.connect(g); g.connect(actx.destination); g.gain.setValueAtTime(.16, actx.currentTime); g.gain.exponentialRampToValueAtTime(.001, actx.currentTime + d); o.start(); o.stop(actx.currentTime + d); } catch (e) {} }
+function show(){
+  var st = seq[idx], tm = $('timer'); tm.classList.toggle('work', st.p === 'work'); tm.classList.toggle('rest', st.p === 'rest');
+  var phase = { ready:'Get ready', work:'Work · 40 seconds', rest:'Rest · 20 seconds', done:'Merry fitmas!' }[st.p];
+  $('t-phase').textContent = phase; $('t-move').textContent = st.n; $('t-clock').textContent = st.p === 'done' ? '✓' : fmt(left);
+  var r = ROUNDS[mins];
+  $('t-meta').textContent = st.p === 'work' ? ('Round ' + st.r + ' of ' + r) : st.p === 'rest' ? ('Next up: ' + st.next) : st.p === 'done' ? 'Now the cool-down, then tap a bauble below.' : (r + ' round' + (r > 1 ? 's' : '') + ' of 6 moves');
+  $('t-ring').style.width = st.s ? ((1 - left / st.s) * 100) + '%' : '100%';
+}
+function step(){ left--; if (left <= 3 && left > 0) beep(660, .12); if (left <= 0) { next(); return; } show(); }
+function next(){ idx++; if (idx >= seq.length - 1) { idx = seq.length - 1; stopTick(); running = false; $('t-start').textContent = 'Start again'; beep(880, .5); show(); return; } left = seq[idx].s; beep(seq[idx].p === 'work' ? 880 : 520, .25); show(); }
+function stopTick(){ clearInterval(ticking); ticking = null; }
+function resetTimer(){ stopTick(); running = false; buildSeq(); idx = 0; left = seq[0].s; $('t-start').textContent = 'Start'; $('timer').classList.remove('work','rest'); $('t-phase').textContent = 'The circuit · 40 sec on, 20 sec rest'; $('t-move').textContent = 'Ready when you are'; $('t-clock').textContent = '0:40'; var r = ROUNDS[mins]; $('t-meta').textContent = r + ' round' + (r > 1 ? 's' : '') + ' of 6 moves'; $('t-ring').style.width = '0'; }
+$('t-start').addEventListener('click', function(){
+  if (seq[idx] && seq[idx].p === 'done') resetTimer();
+  if (running) { running = false; stopTick(); this.textContent = 'Resume'; return; }
+  running = true; this.textContent = 'Pause'; if (actx && actx.state === 'suspended') actx.resume(); show(); ticking = setInterval(step, 1000);
+});
+$('t-skip').addEventListener('click', function(){ if (seq[idx].p === 'done') return; next(); });
+$('t-reset').addEventListener('click', resetTimer);
+$('t-sound').addEventListener('click', function(){ sound = !sound; set('wSound', sound); this.setAttribute('aria-pressed', String(sound)); this.textContent = sound ? 'Sound on' : 'Sound off'; });
+$('t-sound').setAttribute('aria-pressed', String(sound)); $('t-sound').textContent = sound ? 'Sound on' : 'Sound off';
+pickTime(mins);
+// baubles
+var BCOL = ['#B3261E','#D4A62A','#1F5641'];
+var lit = get('baubles', []);
+function bMsg(){ var n = lit.filter(Boolean).length; $('bauble-msg').textContent = n === 12 ? 'All 12 lit! You absolute legend. Merry Christmas!' : n ? (n + ' of 12 done. Keep going!') : ''; }
+for (var b = 0; b < 12; b++) (function(i){
+  var btn = el('button','bauble'); btn.type = 'button'; btn.setAttribute('aria-pressed', String(!!lit[i])); btn.setAttribute('aria-label','Workout ' + (i+1));
+  btn.innerHTML = '<svg viewBox="0 0 56 64" aria-hidden="true"><rect x="22" y="2" width="12" height="9" rx="2" fill="#C9A227"/><circle class="b-body" cx="28" cy="36" r="24"/><ellipse class="b-shine" cx="19" cy="27" rx="5" ry="8" fill="#fff" transform="rotate(-30 19 27)"/></svg>';
+  var body = btn.querySelector('.b-body'); function paint(){ body.style.fill = lit[i] ? BCOL[i % 3] : '#fff'; }
+  paint(); btn.appendChild(el('small', null, String(i+1)));
+  btn.addEventListener('click', function(){ lit[i] = !lit[i]; set('baubles', lit); btn.setAttribute('aria-pressed', String(!!lit[i])); paint(); bMsg(); if (lit[i]) { toast('Bauble ' + (i+1) + ' lit!'); if (lit.filter(Boolean).length === 12) confetti(); } });
+  $('baubles').appendChild(btn);
+})(b);
+bMsg();
+
+/* ---------- 03 gifts ---------- */
+var budget = $('budget'); budget.value = get('budget', '');
+function money(n){ return (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-AU', { minimumFractionDigits: (n % 1 ? 2 : 0), maximumFractionDigits: 2 }); }
+function giftTotals(){
+  var rows = get('gifts', []), p = 0, s = 0;
+  rows.forEach(function(r){ p += parseFloat(r.b) || 0; s += parseFloat(r.s) || 0; });
+  var bud = parseFloat(get('budget','')) || 0, lft = bud - s;
+  $('t-planned').textContent = money(p); $('t-spent').textContent = money(s); $('t-left').textContent = bud ? money(lft) : '–';
+  $('t-left-box').classList.toggle('warn', bud > 0 && lft < 0);
+}
+budget.addEventListener('input', function(){ set('budget', budget.value); giftTotals(); });
+rowTable('gift-rows','gift-add','gifts',[{k:'w',label:'Who'},{k:'i',label:'Gift ideas'},{k:'b',label:'Budget',type:'money'},{k:'s',label:'Spent',type:'money'},{k:'bo',label:'Bought',type:'check'},{k:'wr',label:'Wrapped',type:'check'}],'gift-row',3,giftTotals);
+
+/* ---------- 04 Christmas Day ---------- */
+var TL = [[-300,'Roast meat in the oven (check the weight for timing)'],[-240,'Quick tidy, then set out serving dishes and utensils'],[-180,'Glaze the ham, peel and chop the roast veg'],[-120,'Roast veg in, drinks and seafood on ice'],[-60,'Meat out to rest, plate the prawns and salads'],[-30,'Gravy on, warm the bread, dress the salads'],[-15,'Carve, put it all out and call everyone in'],[0,'Sit down and enjoy it. You did this.'],[30,'Top the pav with cream and fruit'],[120,"Leftovers into the fridge (it's summer!)"]];
+var lunch = $('lunch'); lunch.value = get('lunch','12:30');
+var tlDone = get('tlDone', {});
+function clock(mins){ mins = ((mins % 1440) + 1440) % 1440; var h = Math.floor(mins/60), m = mins % 60, ap = h >= 12 ? 'pm' : 'am', h12 = h % 12 || 12; return h12 + ':' + String(m).padStart(2,'0') + ap; }
+function rel(o){ if (o === 0) return 'Lunch time!'; if (o === 120) return 'Within 2 hrs'; if (o > 0) return 'After lunch'; var a = -o; return a >= 60 ? (a/60) + ' hr' + (a > 60 ? 's' : '') + ' before' : a + ' mins before'; }
+function renderTL(){
+  var parts = (lunch.value || '12:30').split(':'), base = (+parts[0])*60 + (+parts[1]), ol = $('timeline'); ol.textContent = '';
+  TL.forEach(function(t, i){
+    var li = el('li'); if (t[0] === 0) li.className = 'lunchtime'; if (tlDone[i]) li.classList.add('done');
+    var tt = el('span','t', t[0] === 120 ? ('by ' + clock(base + t[0])) : clock(base + t[0])); tt.appendChild(el('small', null, rel(t[0])));
+    var w = el('span','what', t[1]), cb = el('input'); cb.type = 'checkbox'; cb.className = 'tick'; cb.checked = !!tlDone[i]; cb.setAttribute('aria-label','Done: ' + t[1]);
+    cb.addEventListener('change', function(){ tlDone[i] = cb.checked; set('tlDone', tlDone); li.classList.toggle('done', cb.checked); });
+    li.appendChild(tt); li.appendChild(w); li.appendChild(cb); ol.appendChild(li);
+  });
+}
+lunch.addEventListener('input', function(){ set('lunch', lunch.value); renderTL(); });
+renderTL();
+rowTable('family-rows','family-add','family',[{k:'w',label:'What',ph:'e.g. Pavlova'},{k:'b',label:'Who',ph:'e.g. Aunty Sue'}],'two-row',3);
+
+/* ---------- 05 menu & shopping ---------- */
+rowTable('diet-rows','diet-add','diet',[{k:'w',label:'Who'},{k:'n',label:'Needs',ph:'e.g. gluten free'}],'two-row',1);
+var CATS = [['s-fruit','Fruit & veg'],['s-meat','Meat & seafood'],['s-dairy','Dairy & fridge'],['s-pantry','Pantry & baking'],['s-drinks','Drinks & ice'],['s-party','Party extras']];
+$('copy-shop').addEventListener('click', function(){
+  var lines = ['Christmas shopping list'];
+  CATS.forEach(function(c){ var items = get('li-' + c[0], []).filter(function(it){ return !it.d; }); if (items.length) { lines.push('', c[1].toUpperCase()); items.forEach(function(it){ lines.push('- ' + it.t); }); } });
+  if (lines.length === 1) { toast('Add a few items to your list first.'); return; }
+  var text = lines.join('\n');
+  if (navigator.share) { navigator.share({ title:'Christmas shopping list', text:text }).catch(function(){}); return; }
+  if (navigator.clipboard) navigator.clipboard.writeText(text).then(function(){ toast('Shopping list copied!'); }, function(){ toast('Could not copy. Try again.'); });
+});
+
+/* ---------- 06 ham ---------- */
+var STEPS = [['Heat the oven.','Preheat to 180°C (160°C fan). Line a large roasting tray with baking paper.'],['Remove the skin.','Run a small knife under the skin around the shank, then ease it off with your fingers, leaving an even layer of fat.'],['Score and stud.','Score the fat in a diamond pattern about 1 cm deep, without cutting into the meat. Push a clove into each diamond.'],['Make the glaze.','Simmer the maple syrup, orange juice, zest and mustard in a small pan for 5–8 minutes, until slightly syrupy.'],['Bake and baste.','Brush with glaze and bake for about 1½ hours, brushing again every 20 minutes. Wrap the shank in foil if it browns too fast.'],['Rest and carve.','Rest for 15 minutes, then carve. Trim the fat on your plate for a leaner serve.']];
+var hamDone = get('hamSteps', {});
+STEPS.forEach(function(s, i){
+  var li = el('li'), b = el('button','step'); b.type = 'button'; b.setAttribute('aria-pressed', String(!!hamDone[i]));
+  b.appendChild(el('i', null, String(i+1))); var sp = el('span'); var st = el('strong', null, s[0] + ' '); sp.appendChild(st); sp.appendChild(document.createTextNode(s[1])); b.appendChild(sp);
+  b.addEventListener('click', function(){ hamDone[i] = !hamDone[i]; set('hamSteps', hamDone); b.setAttribute('aria-pressed', String(!!hamDone[i])); });
+  li.appendChild(b); $('ham-steps').appendChild(li);
+});
+
+/* ---------- 07 post ---------- */
+var DOM = [['Cards & letters, same state',[11,21],'Mon 21 Dec'],['Cards & letters, interstate',[11,18],'Fri 18 Dec'],['Parcel Post, same state',[11,22],'Tue 22 Dec'],['Parcel Post, interstate (NSW, ACT, Vic, Qld, SA, Tas)*',[11,21],'Mon 21 Dec'],['Parcel Post, to or from WA',[11,18],'Wed 16 – Fri 18 Dec'],['Parcel Post, to or from NT',[11,17],'Mon 14 – Thu 17 Dec'],['Express Post, same state and most interstate',[11,23],'Wed 23 Dec'],['Express Post, from WA or to/from NT',[11,22],'Tue 22 Dec']];
+DOM.forEach(function(r){
+  var tr = el('tr'), n = daysUntil(YEAR, r[1][0], r[1][1]), st = el('span','status');
+  if (n < 0) { st.className += ' gone'; st.textContent = 'Passed'; tr.className = 'passed'; }
+  else if (n === 0) { st.className += ' today'; st.textContent = 'Today!'; }
+  else if (n <= 3) { st.className += ' soon'; st.textContent = n + (n === 1 ? ' day left' : ' days left'); }
+  else { st.className += ' ok'; st.textContent = n + ' days left'; }
+  var td1 = el('td', null, r[0]), td2 = el('td','d', r[2]), td3 = el('td'); td3.appendChild(st);
+  tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3); $('dom-body').appendChild(tr);
+});
+var INTL = [['New Zealand',[[11,15],[11,9],[11,2]]],['United Kingdom',[[11,15],[11,11],[11,4]]],['Europe (major)',[[11,14],[11,11],[11,4]]],['USA',[[11,11],[11,7],[10,30]]],['Canada',[[11,14],[11,8],[11,1]]],['East & South-East Asia',[[11,11],[11,7],[10,30]]],['China',[[11,8],[11,4],[10,27]]]];
+var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+INTL.forEach(function(r){
+  var tr = el('tr'); tr.appendChild(el('td', null, r[0]));
+  r[1].forEach(function(d){ var td = el('td', null, d[1] + ' ' + MON[d[0]]); if (daysUntil(YEAR, d[0], d[1]) < 0) td.className = 'gone'; tr.appendChild(td); });
+  $('intl-body').appendChild(tr);
+});
+rowTable('parcel-rows','parcel-add','parcels',[{k:'p',label:'Parcel & who for'},{k:'l',label:'Last day',ph:'e.g. 21 Dec'},{k:'po',label:'Posted',type:'date'},{k:'e',label:'Expected',type:'date'},{k:'t',label:'Tracking no.'},{k:'a',label:'Arrived',type:'check'}],'parcel-row',2);
+rowTable('card-rows','card-add','cards',[{k:'n',label:'Name'},{k:'ad',label:'Address',type:'check'},{k:'wr',label:'Written',type:'check'},{k:'po',label:'Posted',type:'check'}],'card-row',3);
+
+/* ---------- share & reset ---------- */
+var shareUrl = location.origin + location.pathname;
+$('share-btn').addEventListener('click', function(){
+  var data = { title:'The Busy Mum Christmas Guide', text:"This free Christmas planner from Jayme Burton Coaching is so handy. Grab your copy:", url:shareUrl };
+  if (navigator.share) { navigator.share(data).catch(function(){}); return; }
+  if (navigator.clipboard) navigator.clipboard.writeText(data.text + ' ' + shareUrl).then(function(){ toast('Link copied. Paste it to a friend!'); });
+});
+$('reset').addEventListener('click', function(){
+  if (!window.confirm('Clear everything you have ticked and typed in this planner? This cannot be undone.')) return;
+  var keep = { unlocked: true, name: get('name','') }; state = keep; try { localStorage.setItem(KEY, JSON.stringify(keep)); } catch (e) {} location.reload();
+});
+})();
+</script>
+</body>
+</html>
