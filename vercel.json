@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/xmasguide/api/subscribe", "destination": "/api/subscribe" }
+  ]
+}
