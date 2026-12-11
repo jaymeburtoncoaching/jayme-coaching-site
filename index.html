@@ -34,7 +34,7 @@
 }
 *{box-sizing:border-box;min-width:0;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:var(--sans);background:#E6DDD1;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;-webkit-text-size-adjust:100%}
 img,video{display:block;max-width:100%}
 img{height:auto}
 a{color:inherit}
@@ -233,7 +233,7 @@ footer .f-logo{font-family:var(--serif);color:var(--cream);font-size:1.15rem;mar
 /* mobile sticky */
 .sticky-cta{display:none}
 
-@media all{
+@media(max-width:900px){
   .hero-grid{grid-template-columns:minmax(0,1fr);row-gap:0;text-align:center}
   .hero-copy{display:contents}
   .hero h1{order:1}
@@ -248,7 +248,7 @@ footer .f-logo{font-family:var(--serif);color:var(--cream);font-size:1.15rem;mar
   .story-media{position:relative;top:0;max-width:380px}
   .diff-media{max-width:460px;position:relative;top:0}
 }
-@media all{
+@media(max-width:600px){
   .wrap{padding:0 20px}
   .nav-link{display:none}
   .hero-actions .btn{width:100%}
@@ -263,19 +263,19 @@ footer .f-logo{font-family:var(--serif);color:var(--cream);font-size:1.15rem;mar
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* phone-first: the whole site is one phone-width column, on every screen */
-.site{max-width:480px;margin:0 auto;background:var(--cream);container-type:inline-size;box-shadow:0 0 70px rgba(28,28,28,.14);overflow:clip}
+.site{background:var(--cream);container-type:inline-size;overflow:clip}
 
 /* app section */
 .app{background:var(--cream)}
 .app-vid{position:relative;margin-top:2rem;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#2b241c;box-shadow:var(--shadow)}
 .app-vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.mock{position:relative;margin-top:2.6rem;aspect-ratio:1/1.32}
+.mock{position:relative;margin-top:2.6rem;aspect-ratio:1/1.32;container-type:inline-size;width:100%;max-width:520px;margin-inline:auto}
 .mock-bg{position:absolute;left:-6%;top:14%;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(91,158,158,.45),rgba(91,158,158,.18) 70%);}
-.ph{position:absolute;aspect-ratio:9/19.5;border:max(6px,1.6cqi) solid #1C1C1C;border-radius:9cqi;background:#fff;overflow:hidden;box-shadow:0 30px 60px -24px rgba(28,28,28,.45)}
+.ph{position:absolute;aspect-ratio:9/19.5;border:max(6px,1.8cqi) solid #1C1C1C;border-radius:10cqi;background:#fff;overflow:hidden;box-shadow:0 30px 60px -24px rgba(28,28,28,.45)}
 .ph-front{left:2%;top:0;width:57%;z-index:2}
 .ph-back{right:0;top:12%;width:50%;z-index:1}
 .ph-island{position:absolute;top:2.2%;left:50%;transform:translateX(-50%);width:32%;height:3.4%;border-radius:999px;background:#1C1C1C;z-index:3}
-.ph-screen{position:absolute;inset:0;font-size:2.45cqi;line-height:1.3;color:var(--ink);overflow:hidden}
+.ph-screen{position:absolute;inset:0;font-size:2.75cqi;line-height:1.3;color:var(--ink);overflow:hidden}
 .ph-screen img{display:block;width:100%;height:100%;object-fit:cover}
 /* front: program screen */
 .ph-front .ph-screen{padding:16% 7% 0;background:var(--cream)}
@@ -317,6 +317,22 @@ footer .f-logo{font-family:var(--serif);color:var(--cream);font-size:1.15rem;mar
 .wk-row i{font-style:normal;font-size:.8em;font-weight:700;color:var(--teal)}
 .app-feats{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:.6rem 1.2rem;margin-top:2rem}
 .app-feats li{display:flex;gap:.6rem;align-items:flex-start;font-size:.97rem}
+
+/* computer screens: use the width */
+@media(min-width:901px){
+  .app .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(2rem,5cqi,4.5rem);align-items:start}
+  .app .kicker,.app h2,.app .lead,.app-feats{grid-column:1/-1}
+  .app-feats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:2.6rem}
+  .app-vid{margin-top:2.6rem;max-width:460px;justify-self:end;width:100%}
+  .mock{margin-inline:0}
+  .testi-wall{columns:3;column-gap:1.2rem}
+  .t-card{padding:1.3rem 1.2rem;margin-bottom:1.2rem}
+  .t-card p{font-size:.95rem}
+  .group-pic{aspect-ratio:16/7}
+  .yt-sec .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:4rem;align-items:center;text-align:left}
+  .yt-sec h2{font-size:clamp(2.4rem,4cqi,3.4rem)}
+  .intro-frame{margin:0;width:340px}
+}
 </style>
 </head>
 <body>
